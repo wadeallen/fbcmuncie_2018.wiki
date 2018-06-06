@@ -1,5 +1,3 @@
-# Constitution
-
 ## Name
 
 The name of this Church shall be the First Baptist Church of Muncie, Indiana (hereinafter "Church").
